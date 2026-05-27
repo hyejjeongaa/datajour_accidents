@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>인도 위로 돌진한 차량… 반복되는 도심 사고의 경고</title>
+    <!-- Noto Serif KR (본문), Noto Sans KR (제목) -->
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@700;900&family=Noto+Serif+KR:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./index.css">
+    <!-- 외부 라이브러리 CDN -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+</head>
+<body>
+
+<header>
+    <h1>인도 위로 돌진한 차량… 반복되는 도심 사고의 경고</h1>
+</header>
+
+<main>
+    <section id="intro">
+        <p>평일 오후, 도심 거리에서 흰색 승용차 한 대가 갑자기 인도를 넘어 건물 방향으로 돌진했다. 차량 앞부분은 심하게 파손됐고 보행로에는 범퍼와 부품 조각들이 흩어졌다.</p>
+        <img src="./assets/교통사고_사진_가상1.png" alt="도심 교통사고 현장 가상 이미지 1">
+        <p>다행히 큰 인명 피해는 없지만, 유동 인구가 많은 시간대였다면 대형 사고로 이어질 수 있었다는 우려가 나왔다. 최근 들어 차량이 인도나 상가, 버스정류장 방향으로 돌진하는 사고는 더 이상 낯선 일이 아니다.</p>
+    </section>
+
+    <section id="status">
+        <h2>보행 공간 침범 사고, 최근 5년 새 급증</h2>
+        <p>교통 관련 기관의 가상 분석 자료에 따르면 최근 5년 사이 보행 공간 침범 사고는 약 30% 증가한 것으로 나타났다.</p>
+        <div id="chart-container">
+            <canvas id="bubbleChart"></canvas>
+        </div>
+    </section>
+
+    <section id="analysis">
+        <h2>원인 분석</h2>
+        <p>전문가들은 가장 큰 원인으로 페달 오조작과 운전자 주의 분산을 꼽는다.</p>
+        <img src="./assets/교통사고_사진_가상2.jpg" alt="도심 교통사고 현장 가상 이미지 2">
+    </section>
+
+    <section id="map-section">
+        <h2>시도별 사고건수</h2>
+        <div id="map"></div>
+    </section>
+</main>
+
+<footer>
+    <p>&copy; 탐사보도 프로젝트</p>
+</footer>
+
+<script src="./index.js"></script>
+</body>
+</html>

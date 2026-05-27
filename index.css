@@ -1,0 +1,66 @@
+/* 탐사보도 톤 적용 */
+:root {
+    --bg-color: #F8F6F1;
+    --text-color: #111;
+    --sub-text-color: #333;
+    --accent-color: #8B1A1A; /* 진한 적색 */
+}
+
+body {
+    font-family: 'Noto Serif KR', serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    line-height: 1.8;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    text-align: center;
+    padding: 100px 20px;
+}
+
+header h1 {
+    font-family: 'Noto Sans KR', sans-serif;
+    font-weight: 900;
+    font-size: 3rem;
+    color: var(--text-color);
+}
+
+main {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+section {
+    margin-bottom: 80px;
+}
+
+h2 {
+    font-family: 'Noto Sans KR', sans-serif;
+    font-weight: 700;
+    font-size: 2rem;
+    color: var(--text-color);
+    margin-bottom: 30px;
+}
+
+p {
+    margin-bottom: 20px;
+}
+
+img, #chart-container, #map {
+    width: 100%;
+    max-width: 1100px; /* 본문 폭 확장 */
+    margin: 40px auto;
+    display: block;
+}
+
+#map {
+    height: 640px;
+}
+
+@media (max-width: 768px) {
+    header h1 { font-size: 2rem; }
+    h2 { font-size: 1.5rem; }
+}
